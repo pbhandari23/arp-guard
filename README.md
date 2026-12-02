@@ -4,10 +4,9 @@ CSE 3461 networking project. Detects conflicting IP-to-MAC claims and unusual AR
 
 **Clone the project**
 
-Install Git if needed. On the GitHub repository page, click Code and copy the HTTPS URL.
-Replace REPOSITORY_URL below with that URL, then run:
+Install Git if needed, then run:
 
-git clone REPOSITORY_URL arp-guard
+git clone https://github.com/pbhandari23/arp-guard.git
 cd arp-guard
 
 **Setup**
